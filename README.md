@@ -1,0 +1,2 @@
+# SolidWorksGO
+BEGINNING OF 3D MODELING
